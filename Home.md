@@ -6,7 +6,7 @@ This wiki documents the **lohoff-demo** project: a React/TypeScript showcase app
 
 | Page | Description |
 |------|-------------|
-| [Getting Started](./getting-started.md) | Prerequisites, installation, and local development |
+| [Getting Started](./Gettings Started) | Prerequisites, installation, and local development |
 | [Architecture](./architecture.md) | Tech stack, project structure, and design decisions |
 | [Pages & Routing](./pages-and-routing.md) | Route definitions and page-level behaviour |
 | [Components](./components.md) | Breakdown of all custom components |
