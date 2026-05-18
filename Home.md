@@ -11,7 +11,7 @@ This wiki documents the **lohoff-demo** project: a React/TypeScript showcase app
 | [Pages & Routing](./Pages-&-Routing) | Route definitions and page-level behaviour |
 | [Components](./Components) | Breakdown of all custom components |
 | [State Management](./State-Management) | Zustand store — language, theme, and demo tab state |
-| [Data & Types](./data-and-types.md) | Demo data format, CSV/JSON source, and TypeScript types |
+| [Data & Types](./Data-&-Types) | Demo data format, CSV/JSON source, and TypeScript types |
 | [Theming](./theming.md) | Design system, CSS variables, and dark mode |
 
 ---
