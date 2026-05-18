@@ -13,6 +13,9 @@ This wiki documents the **lohoff-demo** project: a React/TypeScript showcase app
 | [State Management](./State-Management) | Zustand store — language, theme, and demo tab state |
 | [Data & Types](./Data-&-Types) | Demo data format, CSV/JSON source, and TypeScript types |
 | [Theming](./Theming) | Design system, CSS variables, and dark mode |
+| [Features](./Features) | Feature-Log mit Anforderungen und Umsetzungsdetails |
+| [Bugs](./Bugs) | Bug-Tracker mit Status und Lösungsbeschreibungen |
+
 
 ---
 
