@@ -1,5 +1,6 @@
-**Status**: In Bearbeitung
+**Status**: In Bearbeitung  
 **Datum**: 18.05.2026
+**Branch**: [joaohilgert-loh‐3‐french‐translation](https://github.com/HZDigital/lohoff-demo/tree/joaohilgert/loh-3-french-translation)
 
 ### Ziel
 
