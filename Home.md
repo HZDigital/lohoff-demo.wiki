@@ -1,5 +1,3 @@
-# Lohoff Demo — Wiki
-
 This wiki documents the **lohoff-demo** project: a React/TypeScript showcase application built by [HZ Digital](https://hz.digital) for [Lohoff](https://www.lohoff.com), demonstrating a branded landing page and an interactive data playground.
 
 ---
