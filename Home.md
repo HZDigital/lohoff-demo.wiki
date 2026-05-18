@@ -8,7 +8,7 @@ This wiki documents the **lohoff-demo** project: a React/TypeScript showcase app
 |------|-------------|
 | [Getting Started](./Getting-Started) | Prerequisites, installation, and local development |
 | [Architecture](./Architecture) | Tech stack, project structure, and design decisions |
-| [Pages & Routing](./pages-and-routing.md) | Route definitions and page-level behaviour |
+| [Pages & Routing](./Pages-&-Routing) | Route definitions and page-level behaviour |
 | [Components](./components.md) | Breakdown of all custom components |
 | [State Management](./state-management.md) | Zustand store — language, theme, and demo tab state |
 | [Data & Types](./data-and-types.md) | Demo data format, CSV/JSON source, and TypeScript types |
