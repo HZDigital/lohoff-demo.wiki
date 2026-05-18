@@ -6,4 +6,4 @@ This page tracks all features added to the project, including requirements, impl
 
 | # | Feature | Status | Datum |
 |---|---------|--------|-------|
-| [F-001](#f-001-französische-übersetzung-fr) | Französische Übersetzung (FR) | ✅ Umgesetzt | 18.05.2026 |
+| [LOH‐3](./joaohilgert-loh‐3‐french‐translation) | Französische Übersetzung (FR) | In Bearbeitung | 18.05.2026 |
