@@ -12,7 +12,7 @@ This wiki documents the **lohoff-demo** project: a React/TypeScript showcase app
 | [Components](./Components) | Breakdown of all custom components |
 | [State Management](./State-Management) | Zustand store — language, theme, and demo tab state |
 | [Data & Types](./Data-&-Types) | Demo data format, CSV/JSON source, and TypeScript types |
-| [Theming](./theming.md) | Design system, CSS variables, and dark mode |
+| [Theming](./Theming) | Design system, CSS variables, and dark mode |
 
 ---
 
